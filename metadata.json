@@ -1,0 +1,8 @@
+{
+  "name": "GRA Kashmir",
+  "description": "A playable 3D open-world action-adventure game set across Srinagar, Dal Lake, Gulmarg, Pahalgam, and Sonamarg with vehicles, missions, dynamic weather, and day-night cycle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
